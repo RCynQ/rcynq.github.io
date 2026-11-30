@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    Nothing inline runs, and the only thing loaded from another server is the Umami counter of visits (no cookies):
+    its script from cloud.umami.is, its reports to gateway.umami.is. It counts only on the published page, keeps the
+    part of the address after # and ? out of its reports and skips browsers that ask not to be tracked.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="312f1163-387e-481d-8129-a81fc9357263"
+          data-domains="rcynq.github.io" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>
+  <title>RCynQ: Remote Code Synchronization, Quick</title>
+  <meta name="description" content="O RCynQ entrega código sem commit a um computador remoto e traz de volta os ramos dele, sem commits nem pushes: diretamente ou através de nós Relay que só deixam passar tráfego cifrado.">
+  <!-- Proves to Google Search Console that the site is ours; it stays for as long as the site is verified. -->
+  <meta name="google-site-verification" content="KpL1IbUyIbPFM3OONaZ2R67_z_A5ceh1-luDr2iZ8zo">
+  <meta property="og:title" content="RCynQ: Remote Code Synchronization, Quick">
+  <meta property="og:description" content="O RCynQ entrega código sem commit a um computador remoto e traz de volta os ramos dele, sem commits nem pushes: diretamente ou através de nós Relay que só deixam passar tráfego cifrado.">
+  <meta property="og:image" content="https://rcynq.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- The application for search engines and assistants; the other languages get their own description when
+       the page is published (Scripts/Pages/build-pages.mjs). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "RCynQ",
+    "alternateName": "Remote Code Synchronization, Quick",
+    "description": "O RCynQ entrega código sem commit a um computador remoto e traz de volta os ramos dele, sem commits nem pushes: diretamente ou através de nós Relay que só deixam passar tráfego cifrado.",
+    "url": "https://rcynq.github.io/pt/",
+    "applicationCategory": "DeveloperApplication",
+    "applicationSubCategory": "Code synchronization",
+    "operatingSystem": "Windows, Linux, macOS",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "downloadUrl": "https://github.com/RCynQ/RCynQ/releases/latest",
+    "softwareHelp": {
+      "@type": "CreativeWork",
+      "url": "https://github.com/RCynQ/RCynQ/blob/main/Docs/Pt/SetupGuide.md"
+    },
+    "sameAs": [
+      "https://github.com/RCynQ/RCynQ",
+      "https://www.youtube.com/@RCynQ"
+    ],
+    "inLanguage": "pt",
+    "softwareVersion": "0.2.5.1"
+  }
+  </script>
+  <link rel="icon" href="../assets/rcynq.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="canonical" href="https://rcynq.github.io/pt/">
+  <meta property="og:url" content="https://rcynq.github.io/pt/">
+  <link rel="alternate" hreflang="en" href="https://rcynq.github.io/">
+  <link rel="alternate" hreflang="de" href="https://rcynq.github.io/de/">
+  <link rel="alternate" hreflang="es" href="https://rcynq.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://rcynq.github.io/fr/">
+  <link rel="alternate" hreflang="pt" href="https://rcynq.github.io/pt/">
+  <link rel="alternate" hreflang="ru" href="https://rcynq.github.io/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://rcynq.github.io/">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/rcynq.svg" alt=""><span><b class="r">RC</b>yn<b class="q">Q</b></span></a>
+      <nav>
+        <a class="hide-small" href="#why" data-t="nav.why">Vantagens do RCynQ</a>
+        <a href="#download" data-t="nav.download">Transferir</a>
+        <!--
+          The video guides on YouTube, in the colours of the brand with a light glint. A phone has room in the header
+          for the download alone, so there the link steps out.
+        -->
+        <a class="video hide-phone" href="https://www.youtube.com/@RCynQ" data-t="nav.video" data-umami-event="video" data-umami-event-place="header">Tutoriais em vídeo</a>
+        <!-- The language picker: languages.js fills it in; without scripts the page simply stays in English. -->
+        <div class="lang" data-root="../" aria-label="Language"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <!-- The name spelled out: the letters of RCynQ light up in turn. -->
+        <p class="acronym" aria-label="Remote Code sYNchronization, Quick">
+          <span class="letter"><b>R</b>emote</span>
+          <span class="letter"><b>C</b>ode</span>
+          <span class="letter">s<b>yn</b>chronization</span>
+          <span class="letter"><b>Q</b>uick</span>
+        </p>
+        <h1 data-t="hero.title">Leve o seu código para uma máquina remota.<br><em>Sem commit.</em></h1>
+        <p class="lead" data-t="hero.lead">O RCynQ entrega as suas alterações sem commit ao computador que tem o repositório e traz de volta os ramos dele. Diretamente quando os dois se veem; caso contrário, através de um Relay que só deixa passar tráfego cifrado.</p>
+        <div class="actions">
+          <a class="btn accent" id="hero-download" href="#download"><span data-t="hero.download">Transferir o RCynQ</span></a>
+          <a class="btn" href="#how" data-t="hero.how">Como funciona</a>
+        </div>
+        <div class="version"><span data-t="hero.platforms">Livre e de código aberto · Windows · Linux · macOS · aplicação e linha de comandos</span></div>
+
+        <!-- The chain: a patch leaves the Workstation, passes the Relay sealed and lands on the Origin; a bundle comes back. -->
+        <div class="chain" aria-hidden="true">
+          <div class="node workstation">
+            <span class="node-icon">⌨</span>
+            <span class="node-name">Workstation</span>
+            <span class="node-role" data-t="chain.workstation">aqui edita</span>
+          </div>
+          <div class="wire">
+            <i class="packet out"></i>
+            <i class="packet back"></i>
+          </div>
+          <div class="node relay">
+            <span class="node-icon">🔒</span>
+            <span class="node-name">Relay</span>
+            <span class="node-role" data-t="chain.relay">não vê nada</span>
+          </div>
+          <div class="wire">
+            <i class="packet out late"></i>
+            <i class="packet back late"></i>
+          </div>
+          <div class="node origin">
+            <span class="node-icon">⎇</span>
+            <span class="node-name">Origin</span>
+            <span class="node-role" data-t="chain.origin">os repositórios</span>
+          </div>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="dot out"></i><span data-t="chain.patch">as suas alterações, como patch assinado</span></span>
+          <span><i class="dot back"></i><span data-t="chain.bundle">ramos, como pacote Git</span></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="eyebrow" data-t="how.eyebrow">Como funciona</p>
+        <h2 data-t="how.title">Dois botões em vez de um commit e um push</h2>
+        <p class="sub" data-t="how.sub">Um só programa assume um de três papéis em cada computador. Continua a trabalhar onde está; o RCynQ move o código.</p>
+        <ol class="steps">
+          <li>
+            <h3 data-t="how.1.title">Edite onde está</h3>
+            <p data-t="how.1.text">Trabalhe no seu editor habitual na Workstation. Sem commits provisórios nem ramos para limpar depois.</p>
+          </li>
+          <li>
+            <h3 data-t="how.2.title">Envie as alterações</h3>
+            <p data-t="how.2.text">As edições seguem como patch: um manifesto assinado e depois cada ficheiro pelo seu SHA-256.</p>
+          </li>
+          <li>
+            <h3 data-t="how.3.title">Aplicado por inteiro</h3>
+            <p data-t="how.3.text">O Origin aplica tudo ou nada. Um conflito é mostrado ficheiro a ficheiro: manter, aceitar, fundir com o Git ou na sua própria ferramenta de fusão.</p>
+          </li>
+          <li>
+            <h3 data-t="how.4.title">Traga de volta</h3>
+            <p data-t="how.4.text">Um botão traz o ramo atual como pacote Git incremental, até para uma pasta vazia.</p>
+          </li>
+        </ol>
+        <div class="roles">
+          <div class="role"><h3>Workstation</h3><p data-t="role.workstation">O computador onde trabalha. Guarda as cópias de trabalho, envia alterações e obtém ramos.</p></div>
+          <div class="role"><h3>Relay</h3><p data-t="role.relay">Qualquer computador que ambas as extremidades alcancem. Reencaminha SSH, não tem repositório e não vê conteúdo.</p></div>
+          <div class="role"><h3>Origin</h3><p data-t="role.origin">O computador com os repositórios privados. O RCynQ só os lê; lá, só muda aquilo que enviou.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="relay" class="alt">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow" data-t="relay.eyebrow">Nós Relay</p>
+          <h2 data-t="relay.title">O seu código chega aonde não consegue ir</h2>
+          <p class="sub" data-t="relay.sub">O repositório está numa rede fechada e a máquina do programador fora dela. Ponha um Relay entre eles: serve qualquer máquina com servidor SSH que ambos alcancem, como uma VM na nuvem, um bastião, um gateway do escritório ou o computador de um colega.</p>
+          <ul class="checks">
+            <li data-t="relay.1">Uma cadeia passa por tantos Relay quantos o caminho precisar:<br><code class="route">Workstation → Relay 1 → Relay 2 → Origin</code></li>
+            <li data-t="relay.2">Um Relay fica passivo. A chave de um nó em <code>authorized_keys</code> só pode reencaminhar para os nós seguintes do caminho e não executa nenhum comando</li>
+            <li data-t="relay.3">O tráfego é cifrado de ponta a ponta: o Relay nunca vê um ficheiro, um ramo nem o caminho de um repositório</li>
+            <li data-t="relay.4">Um nó pode ter rotas de reserva, por exemplo dois túneis. O RCynQ muda sozinho para outra rota quando a atual deixa de responder</li>
+          </ul>
+        </div>
+        <div class="hops" aria-hidden="true">
+          <div class="hop"><span>Workstation</span><small data-t="hops.workstation">o seu sistema</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop relay"><span>Relay 1</span><small data-t="hops.relay1">uma VM na nuvem</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop relay"><span>Relay 2</span><small data-t="hops.relay2">o bastião do escritório</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop origin"><span>Origin</span><small data-t="hops.origin">a rede fechada</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="eyebrow" data-t="why.eyebrow">Vantagens do RCynQ</p>
+        <h2 data-t="why.title">Configuração rápida, entrega fiável</h2>
+        <p class="sub" data-t="why.sub">Feito para redes fechadas, onde o código tem de chegar de forma segura e simples à máquina com o repositório.</p>
+        <div class="cards">
+          <div class="card"><div class="icon" aria-hidden="true">⚡</div><h3 data-t="why.1.title">Entrega flexível</h3><p data-t="why.1.text">O trabalho em curso chega ao Origin como patch, sem commits nem pushes. Também pode enviar commits, por exemplo quando prepara um ramo de versão.</p></div>
+          <div class="card"><div class="card-head"><div class="icon" aria-hidden="true">🩹</div><span class="new" data-t="why.new">Novidade!</span></div><h3 data-t="why.2.title">Patches à mão</h3><p data-t="why.2.text">Guarde as alterações que escolher num ficheiro <code>.patch</code> comum e aplique-o depois por inteiro ou ficheiro a ficheiro. Nada vai para o índice nem para um commit.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎒</div><h3 data-t="why.3.title">Portátil</h3><p data-t="why.3.text">Não é preciso instalar a aplicação: basta a versão portátil. Todas as definições ficam na própria pasta da aplicação.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🔏</div><h3 data-t="why.4.title">Um Relay nunca vê o seu código</h3><p data-t="why.4.text">O tráfego é cifrado de ponta a ponta: um Relay reencaminha-o, mas não o consegue ler. Os patches são assinados com ECDSA P-256: um falso ou repetido é recusado, e nenhum ficheiro fica fora da árvore de trabalho.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🧊</div><h3 data-t="why.5.title">O Origin fica nas suas mãos</h3><p data-t="why.5.text">O RCynQ não escreve remotes, referências nem definições no repositório dele e não cria commits. Lá só mudam os ficheiros que enviou ou aplicou, e o ramo só avança se tiver permitido commits.</p></div>
+          <div class="card"><div class="card-head"><div class="icon" aria-hidden="true">🧩</div><span class="new" data-t="why.new">Novidade!</span></div><h3 data-t="why.6.title">Conflitos na sua ferramenta</h3><p data-t="why.6.text">O Git funde sozinho as alterações em sítios diferentes, e os ficheiros cujas alterações colidem abrem-se um a um na sua ferramenta de fusão habitual: VS Code, Visual Studio, JetBrains, KDiff3, Meld, WinMerge, Beyond Compare e outras. Nada é escrito até cada ficheiro estar fundido.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🚪</div><h3 data-t="why.7.title">Sem servidor SSH? Não faz mal</h3><p data-t="why.7.text">Um nó final pode aceitar ligações na sua própria porta TLS, verificada por um certificado fixado.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">📚</div><h3 data-t="why.8.title">Muitos repositórios</h3><p data-t="why.8.text">Registe no Origin quantos precisar e mude entre eles a partir de qualquer lado, sem reiniciar.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">⌘</div><h3 data-t="why.9.title">Janela ou terminal</h3><p data-t="why.9.text">Uma aplicação de ambiente de trabalho para o dia a dia e a linha de comandos <code>rcynq</code> para scripts.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="alt">
+      <div class="wrap">
+        <p class="eyebrow" data-t="start.eyebrow">Primeiros passos</p>
+        <h2 data-t="start.title">De computadores vazios ao primeiro Pull</h2>
+        <p class="sub" data-t="start.sub">Nenhum servidor para nos alugar, nenhuma conta, nenhuma nuvem no meio: só as suas máquinas.</p>
+        <ol class="steps three">
+          <li>
+            <h3 data-t="start.1.title">Instale</h3>
+            <p data-t="start.1.text">Instale o RCynQ na Workstation e no Origin, e num Relay se precisar, e escolha o papel de cada um.</p>
+          </li>
+          <li>
+            <h3 data-t="start.2.title">Ligue os nós</h3>
+            <p data-t="start.2.text">Crie um convite num nó e cole-o no vizinho: uma linha de texto leva tudo, e o RCynQ permite as chaves sozinho. Onde um convite não for possível, os ficheiros de nó fazem o mesmo.</p>
+          </li>
+          <li>
+            <h3 data-t="start.3.title">Pull e envio</h3>
+            <p data-t="start.3.text">Execute o diagnóstico, prima Pull, edite um ficheiro e prima «Enviar alterações». Pronto.</p>
+          </li>
+        </ol>
+        <p class="note" data-t="start.note"><b>Passo a passo:</b> o guia de configuração percorre cada comando para Windows, Linux e macOS.</p>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <p class="eyebrow" data-t="dl.eyebrow">Transferir</p>
+        <h2 data-t="dl.title">Obtenha o RCynQ</h2>
+        <p class="sub" data-t="dl.sub">A mesma versão em todos os nós de uma cadeia.<br>Na Workstation e no Origin é preciso o Git.</p>
+        <div class="downloads">
+          <div class="download" data-os="windows">
+            <h3>Windows</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.windows">Um instalador só para si, sem direitos de administrador (as definições e os dados ficam dentro da instalação), ou para todos os utilizadores do computador.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="windows" data-umami-event-place="card" data-t="dl.button">Transferir</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="zip" data-umami-event="download" data-umami-event-package="windows-zip" data-umami-event-place="card" data-t="dl.windows.other">ou o arquivo .zip portátil</a>
+          </div>
+          <div class="download" data-os="linux">
+            <h3>Linux</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.linux">Um pacote para Ubuntu, Debian e afins: o Git e o cliente SSH vêm com ele.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="deb" data-umami-event="download" data-umami-event-package="linux-deb" data-umami-event-place="card" data-t="dl.button">Transferir</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="linux-archive" data-umami-event-place="card" data-t="dl.linux.other">ou o arquivo .tar.gz portátil</a>
+          </div>
+          <div class="download" data-os="macos">
+            <h3>macOS</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.macos">Um arquivo portátil para Mac com Apple silicon.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="macos" data-umami-event-place="card" data-t="dl.button">Transferir</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="intel" data-umami-event="download" data-umami-event-package="macos-intel" data-umami-event-place="card" data-t="dl.macos.other">ou para Mac com processador Intel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-main">
+        <span data-t="foot.name">O RCynQ é software livre sob a licença GPL-3.0-or-later.</span>
+        <!-- The video guides once more, as an ordinary button: the header has no room for them on a phone. -->
+        <a class="btn small video" href="https://www.youtube.com/@RCynQ" data-t="nav.video" data-umami-event="video" data-umami-event-place="footer">Tutoriais em vídeo</a>
+      </div>
+      <span>
+        <a href="https://github.com/RCynQ/RCynQ" data-t="foot.source">Código</a> ·
+        <a id="guide-link" href="https://github.com/RCynQ/RCynQ/blob/main/Docs/Pt/SetupGuide.md" data-t="foot.guide">Guia de configuração</a> ·
+        <a id="architecture-link" href="https://github.com/RCynQ/RCynQ/blob/main/Docs/Pt/Architecture.md" data-t="foot.architecture">Arquitetura</a> ·
+        <a href="https://github.com/RCynQ/RCynQ/blob/main/LICENSE.txt" data-t="foot.license">Licença</a> ·
+        <a href="https://github.com/RCynQ/RCynQ/releases" data-t="foot.releases">Todas as versões</a> ·
+        <a href="mailto:project.rcynq@gmail.com" data-t="foot.mail">Escreva-nos</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../assets/languages.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

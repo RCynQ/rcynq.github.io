@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    Nothing inline runs, and the only thing loaded from another server is the Umami counter of visits (no cookies):
+    its script from cloud.umami.is, its reports to gateway.umami.is. It counts only on the published page, keeps the
+    part of the address after # and ? out of its reports and skips browsers that ask not to be tracked.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="312f1163-387e-481d-8129-a81fc9357263"
+          data-domains="rcynq.github.io" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>
+  <title>RCynQ: Remote Code Synchronization, Quick</title>
+  <meta name="description" content="RCynQ доставляет незакоммиченный код на удалённый компьютер и приносит обратно его ветки, без коммитов и пушей: напрямую или через узлы Relay, которые пропускают только зашифрованный трафик.">
+  <!-- Proves to Google Search Console that the site is ours; it stays for as long as the site is verified. -->
+  <meta name="google-site-verification" content="KpL1IbUyIbPFM3OONaZ2R67_z_A5ceh1-luDr2iZ8zo">
+  <meta property="og:title" content="RCynQ: Remote Code Synchronization, Quick">
+  <meta property="og:description" content="RCynQ доставляет незакоммиченный код на удалённый компьютер и приносит обратно его ветки, без коммитов и пушей: напрямую или через узлы Relay, которые пропускают только зашифрованный трафик.">
+  <meta property="og:image" content="https://rcynq.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- The application for search engines and assistants; the other languages get their own description when
+       the page is published (Scripts/Pages/build-pages.mjs). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "RCynQ",
+    "alternateName": "Remote Code Synchronization, Quick",
+    "description": "RCynQ доставляет незакоммиченный код на удалённый компьютер и приносит обратно его ветки, без коммитов и пушей: напрямую или через узлы Relay, которые пропускают только зашифрованный трафик.",
+    "url": "https://rcynq.github.io/ru/",
+    "applicationCategory": "DeveloperApplication",
+    "applicationSubCategory": "Code synchronization",
+    "operatingSystem": "Windows, Linux, macOS",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "downloadUrl": "https://github.com/RCynQ/RCynQ/releases/latest",
+    "softwareHelp": {
+      "@type": "CreativeWork",
+      "url": "https://github.com/RCynQ/RCynQ/blob/main/Docs/Ru/SetupGuide.md"
+    },
+    "sameAs": [
+      "https://github.com/RCynQ/RCynQ",
+      "https://www.youtube.com/@RCynQ"
+    ],
+    "inLanguage": "ru",
+    "softwareVersion": "0.2.5.1"
+  }
+  </script>
+  <link rel="icon" href="../assets/rcynq.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="canonical" href="https://rcynq.github.io/ru/">
+  <meta property="og:url" content="https://rcynq.github.io/ru/">
+  <link rel="alternate" hreflang="en" href="https://rcynq.github.io/">
+  <link rel="alternate" hreflang="de" href="https://rcynq.github.io/de/">
+  <link rel="alternate" hreflang="es" href="https://rcynq.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://rcynq.github.io/fr/">
+  <link rel="alternate" hreflang="pt" href="https://rcynq.github.io/pt/">
+  <link rel="alternate" hreflang="ru" href="https://rcynq.github.io/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://rcynq.github.io/">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/rcynq.svg" alt=""><span><b class="r">RC</b>yn<b class="q">Q</b></span></a>
+      <nav>
+        <a class="hide-small" href="#why" data-t="nav.why">Преимущества RCynQ</a>
+        <a href="#download" data-t="nav.download">Скачать</a>
+        <!--
+          The video guides on YouTube, in the colours of the brand with a light glint. A phone has room in the header
+          for the download alone, so there the link steps out.
+        -->
+        <a class="video hide-phone" href="https://www.youtube.com/@RCynQ" data-t="nav.video" data-umami-event="video" data-umami-event-place="header">Видеоинструкции</a>
+        <!-- The language picker: languages.js fills it in; without scripts the page simply stays in English. -->
+        <div class="lang" data-root="../" aria-label="Language"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <!-- The name spelled out: the letters of RCynQ light up in turn. -->
+        <p class="acronym" aria-label="Remote Code sYNchronization, Quick">
+          <span class="letter"><b>R</b>emote</span>
+          <span class="letter"><b>C</b>ode</span>
+          <span class="letter">s<b>yn</b>chronization</span>
+          <span class="letter"><b>Q</b>uick</span>
+        </p>
+        <h1 data-t="hero.title">Доставьте код на удалённую машину.<br><em>Без коммита.</em></h1>
+        <p class="lead" data-t="hero.lead">RCynQ переносит незакоммиченные изменения на компьютер с репозиторием и приносит обратно его ветки. Если машины видят друг друга, то напрямую, а если нет — через узел Relay, который пропускает только зашифрованный трафик.</p>
+        <div class="actions">
+          <a class="btn accent" id="hero-download" href="#download"><span data-t="hero.download">Скачать RCynQ</span></a>
+          <a class="btn" href="#how" data-t="hero.how">Как это работает</a>
+        </div>
+        <div class="version"><span data-t="hero.platforms">Бесплатно и с открытым кодом · Windows · Linux · macOS · приложение и командная строка</span></div>
+
+        <!-- The chain: a patch leaves the Workstation, passes the Relay sealed and lands on the Origin; a bundle comes back. -->
+        <div class="chain" aria-hidden="true">
+          <div class="node workstation">
+            <span class="node-icon">⌨</span>
+            <span class="node-name">Workstation</span>
+            <span class="node-role" data-t="chain.workstation">здесь вы пишете код</span>
+          </div>
+          <div class="wire">
+            <i class="packet out"></i>
+            <i class="packet back"></i>
+          </div>
+          <div class="node relay">
+            <span class="node-icon">🔒</span>
+            <span class="node-name">Relay</span>
+            <span class="node-role" data-t="chain.relay">ничего не видит</span>
+          </div>
+          <div class="wire">
+            <i class="packet out late"></i>
+            <i class="packet back late"></i>
+          </div>
+          <div class="node origin">
+            <span class="node-icon">⎇</span>
+            <span class="node-name">Origin</span>
+            <span class="node-role" data-t="chain.origin">репозитории</span>
+          </div>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="dot out"></i><span data-t="chain.patch">ваши правки — подписанным патчем</span></span>
+          <span><i class="dot back"></i><span data-t="chain.bundle">ветки — Git-бандлом</span></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="eyebrow" data-t="how.eyebrow">Как это работает</p>
+        <h2 data-t="how.title">Две кнопки вместо коммита и пуша</h2>
+        <p class="sub" data-t="how.sub">Одна программа на каждом компьютере берёт одну из трёх ролей. Вы работаете там же, где и раньше, а код переносит RCynQ.</p>
+        <ol class="steps">
+          <li>
+            <h3 data-t="how.1.title">Правьте у себя</h3>
+            <p data-t="how.1.text">Работайте в привычном редакторе на Workstation. Никаких WIP-коммитов и веток, которые потом придётся чистить.</p>
+          </li>
+          <li>
+            <h3 data-t="how.2.title">Отправьте изменения</h3>
+            <p data-t="how.2.text">Правки уходят патчем: подписанный манифест, затем каждый файл по его SHA-256.</p>
+          </li>
+          <li>
+            <h3 data-t="how.3.title">Применяется целиком</h3>
+            <p data-t="how.3.text">Origin применяет всё или ничего. Конфликт показан по файлам: оставить, взять, слить средствами Git или в своём инструменте слияния.</p>
+          </li>
+          <li>
+            <h3 data-t="how.4.title">Заберите обратно</h3>
+            <p data-t="how.4.text">Одна кнопка приносит текущую ветку инкрементальным Git-бандлом, даже в пустую папку.</p>
+          </li>
+        </ol>
+        <div class="roles">
+          <div class="role"><h3>Workstation</h3><p data-t="role.workstation">Компьютер, на котором вы работаете. Хранит рабочие копии, отправляет изменения, забирает ветки.</p></div>
+          <div class="role"><h3>Relay</h3><p data-t="role.relay">Любой компьютер, до которого дотягиваются оба конца. Пересылает SSH, не хранит репозиториев и не видит содержимого.</p></div>
+          <div class="role"><h3>Origin</h3><p data-t="role.origin">Компьютер с закрытыми репозиториями. RCynQ их только читает; меняется там лишь то, что вы отправили сами.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="relay" class="alt">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow" data-t="relay.eyebrow">Узлы Relay</p>
+          <h2 data-t="relay.title">Код попадает туда, куда вам не дотянуться</h2>
+          <p class="sub" data-t="relay.sub">Репозиторий — в закрытой сети, машина разработчика — за её пределами. Поставьте между ними Relay: подойдёт любая машина с SSH-сервером, до которой дотягиваются обе стороны, например облачная виртуалка, bastion-хост, офисный шлюз или компьютер коллеги.</p>
+          <ul class="checks">
+            <li data-t="relay.1">В цепочке может быть сколько угодно узлов Relay:<br><code class="route">Workstation → Relay 1 → Relay 2 → Origin</code></li>
+            <li data-t="relay.2">Relay остаётся пассивным. Ключу узла в <code>authorized_keys</code> разрешён проброс только к следующим узлам на пути и ни одной команды</li>
+            <li data-t="relay.3">Трафик зашифрован из конца в конец: Relay не видит ни файлов, ни веток, ни путей к репозиториям</li>
+            <li data-t="relay.4">У узла могут быть запасные маршруты, например два туннеля. RCynQ переключается автоматически на альтернативный маршрут, если текущий перестал отвечать</li>
+          </ul>
+        </div>
+        <div class="hops" aria-hidden="true">
+          <div class="hop"><span>Workstation</span><small data-t="hops.workstation">ваша система</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop relay"><span>Relay 1</span><small data-t="hops.relay1">облачная VM</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop relay"><span>Relay 2</span><small data-t="hops.relay2">офисный bastion</small></div>
+          <div class="hop-line"><i></i></div>
+          <div class="hop origin"><span>Origin</span><small data-t="hops.origin">закрытая сеть</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="eyebrow" data-t="why.eyebrow">Преимущества RCynQ</p>
+        <h2 data-t="why.title">Быстрая настройка, надёжная доставка</h2>
+        <p class="sub" data-t="why.sub">Сделан для закрытых сетей, где код должен безопасно и легко дойти до машины с репозиторием.</p>
+        <div class="cards">
+          <div class="card"><div class="icon" aria-hidden="true">⚡</div><h3 data-t="why.1.title">Гибкая доставка</h3><p data-t="why.1.text">Незаконченная работа уходит в Origin патчем, без коммитов и пушей. Доступна и отправка коммитов, например когда готовится релизная ветка.</p></div>
+          <div class="card"><div class="card-head"><div class="icon" aria-hidden="true">🩹</div><span class="new" data-t="why.new">Новинка!</span></div><h3 data-t="why.2.title">Патчи вручную</h3><p data-t="why.2.text">Сохраните выбранные правки в обычный файл <code>.patch</code>, а потом примените его целиком или по отдельным файлам. Ничего не попадает ни в индекс, ни в коммит.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎒</div><h3 data-t="why.3.title">Портативность</h3><p data-t="why.3.text">Необязательно устанавливать приложение, достаточно использовать портативную версию. Все настройки хранятся прямо в папке с приложением.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🔏</div><h3 data-t="why.4.title">Relay не видит ваш код</h3><p data-t="why.4.text">Трафик зашифрован из конца в конец: Relay передаёт его дальше, но прочитать не может. Патчи подписаны ECDSA P-256: поддельный или повторный будет отклонён, а файл не выйдет за пределы рабочего дерева.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🧊</div><h3 data-t="why.5.title">Origin в ваших руках</h3><p data-t="why.5.text">RCynQ не пишет в его репозиторий ни remote, ни ссылки, ни настройки и сам не создаёт коммитов. Там меняются только файлы, которые вы отправили или применили, а ветка сдвигается вперёд, только если вы разрешили коммиты.</p></div>
+          <div class="card"><div class="card-head"><div class="icon" aria-hidden="true">🧩</div><span class="new" data-t="why.new">Новинка!</span></div><h3 data-t="why.6.title">Конфликты в вашем инструменте</h3><p data-t="why.6.text">Git сам сливает правки в разных местах, а файлы со спорными правками по одному открываются в привычном инструменте слияния: VS Code, Visual Studio, JetBrains, KDiff3, Meld, WinMerge, Beyond Compare и других. Пока не слит каждый файл, ничего не записывается.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🚪</div><h3 data-t="why.7.title">Нет SSH-сервера? Не беда</h3><p data-t="why.7.text">Конечный узел может принимать подключения на собственном TLS-порту с закреплённым сертификатом.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">📚</div><h3 data-t="why.8.title">Много репозиториев</h3><p data-t="why.8.text">Зарегистрируйте на Origin сколько нужно и переключайтесь между ними с любой стороны без перезапуска.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">⌘</div><h3 data-t="why.9.title">Окно или терминал</h3><p data-t="why.9.text">Приложение для каждого дня и командная строка <code>rcynq</code> для скриптов.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="alt">
+      <div class="wrap">
+        <p class="eyebrow" data-t="start.eyebrow">Начало работы</p>
+        <h2 data-t="start.title">От пустых компьютеров до первого Pull</h2>
+        <p class="sub" data-t="start.sub">Не нужно арендовать у нас сервер, заводить аккаунт или пускать облако в середину: только ваши машины.</p>
+        <ol class="steps three">
+          <li>
+            <h3 data-t="start.1.title">Установите</h3>
+            <p data-t="start.1.text">Поставьте RCynQ на Workstation и Origin, а если нужен Relay, то и на него, и выберите роль каждого.</p>
+          </li>
+          <li>
+            <h3 data-t="start.2.title">Соедините узлы</h3>
+            <p data-t="start.2.text">Создайте приглашение на одном узле и вставьте его на соседнем: в одной строке текста есть всё нужное, а ключи RCynQ разрешит сам. Где приглашение не подходит, то же сделают файлы узлов.</p>
+          </li>
+          <li>
+            <h3 data-t="start.3.title">Pull и отправка</h3>
+            <p data-t="start.3.text">Запустите диагностику, нажмите Pull, поправьте файл, нажмите «Отправить изменения». Готово.</p>
+          </li>
+        </ol>
+        <p class="note" data-t="start.note"><b>Шаг за шагом:</b> руководство по настройке проводит через каждую команду для Windows, Linux и macOS.</p>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <p class="eyebrow" data-t="dl.eyebrow">Скачать</p>
+        <h2 data-t="dl.title">Скачайте RCynQ</h2>
+        <p class="sub" data-t="dl.sub">На всех узлах цепочки одна и та же версия.<br>На Workstation и Origin нужен Git.</p>
+        <div class="downloads">
+          <div class="download" data-os="windows">
+            <h3>Windows</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.windows">Установщик только для вас, без прав администратора (настройки и данные остаются внутри папки установки), или для всех пользователей компьютера.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="windows" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="zip" data-umami-event="download" data-umami-event-package="windows-zip" data-umami-event-place="card" data-t="dl.windows.other">или портативный архив .zip</a>
+          </div>
+          <div class="download" data-os="linux">
+            <h3>Linux</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.linux">Пакет для Ubuntu, Debian и родственных систем: Git и SSH-клиент ставятся вместе с ним.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="deb" data-umami-event="download" data-umami-event-package="linux-deb" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="linux-archive" data-umami-event-place="card" data-t="dl.linux.other">или портативный архив .tar.gz</a>
+          </div>
+          <div class="download" data-os="macos">
+            <h3>macOS</h3>
+            <div class="meta"></div>
+            <p class="hint" data-t="dl.macos">Портативный архив для Mac на Apple silicon.</p>
+            <a class="btn accent" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="url" data-umami-event="download" data-umami-event-package="macos" data-umami-event-place="card" data-t="dl.button">Скачать</a>
+            <a class="other" href="https://github.com/RCynQ/RCynQ/releases/latest" data-field="intel" data-umami-event="download" data-umami-event-package="macos-intel" data-umami-event-place="card" data-t="dl.macos.other">или для Mac с процессором Intel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-main">
+        <span data-t="foot.name">RCynQ — свободная программа под лицензией GPL-3.0-or-later.</span>
+        <!-- The video guides once more, as an ordinary button: the header has no room for them on a phone. -->
+        <a class="btn small video" href="https://www.youtube.com/@RCynQ" data-t="nav.video" data-umami-event="video" data-umami-event-place="footer">Видеоинструкции</a>
+      </div>
+      <span>
+        <a href="https://github.com/RCynQ/RCynQ" data-t="foot.source">Исходный код</a> ·
+        <a id="guide-link" href="https://github.com/RCynQ/RCynQ/blob/main/Docs/Ru/SetupGuide.md" data-t="foot.guide">Руководство по настройке</a> ·
+        <a id="architecture-link" href="https://github.com/RCynQ/RCynQ/blob/main/Docs/Ru/Architecture.md" data-t="foot.architecture">Архитектура</a> ·
+        <a href="https://github.com/RCynQ/RCynQ/blob/main/LICENSE.txt" data-t="foot.license">Лицензия</a> ·
+        <a href="https://github.com/RCynQ/RCynQ/releases" data-t="foot.releases">Все выпуски</a> ·
+        <a href="mailto:project.rcynq@gmail.com" data-t="foot.mail">Написать нам</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../assets/languages.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
